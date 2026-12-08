@@ -4,7 +4,7 @@ Predictive modelling of customer churn for a telecommunications provider, using 
 
 **Research question:** How do different machine learning algorithms perform in predicting customer churn in the telecommunications industry, and to what extent can preprocessing and visualisation help explain churn behaviour and select the best model for deployment?
 
-📄 **Full report:** [`report/Telecom_Churn_Report.pdf`](report/Telecom_Churn_Report.pdf) (Word version: [`.docx`](report/Telecom_Churn_Report.docx))
+📄 **Full report (19 pages):** [`report/Telecom_Churn_Report.pdf`](report/Telecom_Churn_Report.pdf) (Word version: [`.docx`](report/Telecom_Churn_Report.docx)). It contains the abstract, objectives, data description, factor-by-factor analysis, correlation matrix, model interpretation, conclusion and future research.
 📓 **Notebook:** [`notebooks/telecom_churn_analysis.ipynb`](notebooks/telecom_churn_analysis.ipynb)
 
 ---
@@ -21,10 +21,15 @@ The exploratory analysis points to a consistent churn profile:
 | **Total charges** | Churn is more common among customers with low total charges ($0–$2,000) |
 | **Support and protection services** | Customers without tech support, online security or device protection churn more |
 | **Household** | Customers without a partner or without dependents churn more |
+| **Correlations** | Tenure and total charges are strongly correlated (0.85), total and monthly charges moderately (0.64), monthly charges and tenure weakly (0.25) |
 
 <p align="center">
   <img src="images/contract_vs_churn.png" width="48%" alt="Contract type and churn"/>
   <img src="images/tenure_vs_churn.png" width="48%" alt="Tenure distribution by churn status"/>
+</p>
+<p align="center">
+  <img src="images/monthly_charges_vs_churn.png" width="48%" alt="Monthly charges distribution by churn status"/>
+  <img src="images/correlation_matrix.png" width="40%" alt="Correlation matrix of tenure, monthly charges and total charges"/>
 </p>
 
 **Business implication:** retention effort is best focused on new, month-to-month, higher-priced customers who lack support and protection add-ons. Practical levers include onboarding in the first year, incentives to move to longer contracts, and bundling tech support and security services.
@@ -72,7 +77,9 @@ Telecom-churn-analysis/
 │   └── telecom_churn_analysis.ipynb    # EDA, preprocessing, modelling
 ├── report/
 │   ├── Telecom_Churn_Report.pdf
-│   └── Telecom_Churn_Report.docx
+│   ├── Telecom_Churn_Report.docx
+│   ├── Telecom_Churn_Presentation.pdf
+│   └── Telecom_Churn_Presentation.pptx
 └── images/                             # charts used in this README
 ```
 
@@ -109,4 +116,4 @@ The Telco Customer Churn dataset, sourced from Kaggle: 7,043 customers and 20 fe
 
 ## Author
 
-**Daivin Njoroge**: Statistician (BSc Statistics, Jomo Kenyatta University) · GitHub: [@Statwriter22](https://github.com/Statwriter22)
+**Daivin Nganga Njoroge**: Statistician (BSc Statistics, Jomo Kenyatta University) · [LinkedIn](https://www.linkedin.com/in/daivin-nganga-247512261/) · GitHub: [@Statwriter22](https://github.com/Statwriter22)
